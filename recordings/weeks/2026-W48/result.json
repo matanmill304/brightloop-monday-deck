@@ -360,11 +360,263 @@
         "text": "Open Bolt's pricing page",
         "url": "https://bolt.new/pricing"
       }
+    },
+    {
+      "id": "maya-bolt-8",
+      "source_ids": [
+        "pr-112901"
+      ],
+      "confidence": 0.9,
+      "action": "Update the Bolt pricing slide: headline: \"Explore plans\" → \"Pricing\".",
+      "why": "Stated on Bolt's own pricing page (https://bolt.new/pricing) on Nov 29, 2026.",
+      "competitor": "Bolt",
+      "page": "pricing",
+      "change": [
+        "headline: \"Explore plans\" → \"Pricing\""
+      ],
+      "change_detail": [
+        {
+          "kind": "headline",
+          "plan": null,
+          "old": "Explore plans",
+          "new": "Pricing"
+        }
+      ],
+      "links": [
+        "https://bolt.new/pricing"
+      ],
+      "sources": [
+        {
+          "id": "pr-112901",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        }
+      ],
+      "cta": {
+        "text": "Open Bolt's pricing page",
+        "url": "https://bolt.new/pricing"
+      }
+    },
+    {
+      "id": "maya-bolt-9",
+      "source_ids": [
+        "pr-112902"
+      ],
+      "confidence": 0.9,
+      "action": "Update the Bolt pricing slide: subheadline: \"Start for free. Upgrade as you grow.\" → \"Start for free. Upgrade as you go.\".",
+      "why": "Stated on Bolt's own pricing page (https://bolt.new/pricing) on Nov 29, 2026.",
+      "competitor": "Bolt",
+      "page": "pricing",
+      "change": [
+        "subheadline: \"Start for free. Upgrade as you grow.\" → \"Start for free. Upgrade as you go.\""
+      ],
+      "change_detail": [
+        {
+          "kind": "subheadline",
+          "plan": null,
+          "old": "Start for free. Upgrade as you grow.",
+          "new": "Start for free. Upgrade as you go."
+        }
+      ],
+      "links": [
+        "https://bolt.new/pricing"
+      ],
+      "sources": [
+        {
+          "id": "pr-112902",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        }
+      ],
+      "cta": {
+        "text": "Open Bolt's pricing page",
+        "url": "https://bolt.new/pricing"
+      }
+    },
+    {
+      "id": "maya-bolt-10",
+      "source_ids": [
+        "pr-112903"
+      ],
+      "confidence": 0.9,
+      "action": "Update the Bolt pricing slide: Top-of-page buttons changed: now \"Monthly\"; now \"Yearly\"; now \"Start free\"; now \"Get Pro\"; now \"Start a team\"; no longer \"YEARLY SAVE UP TO 28%\"; no longer….",
+      "why": "Stated on Bolt's own pricing page (https://bolt.new/pricing) on Nov 29, 2026.",
+      "competitor": "Bolt",
+      "page": "pricing",
+      "change": [
+        "top-of-page buttons: now \"Monthly\"; now \"Yearly\"; now \"Start free\"; now \"Get Pro\"; now \"Start a team\"; no longer \"YEARLY SAVE UP TO 28%\"; no longer \"MONTHLY\""
+      ],
+      "change_detail": [
+        {
+          "kind": "buttons",
+          "plan": null,
+          "old": null,
+          "new": "now \"Monthly\"; now \"Yearly\"; now \"Start free\"; now \"Get Pro\"; now \"Start a team\"; no longer \"YEARLY SAVE UP TO 28%\"; no longer \"MONTHLY\""
+        }
+      ],
+      "links": [
+        "https://bolt.new/pricing"
+      ],
+      "sources": [
+        {
+          "id": "pr-112903",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        }
+      ],
+      "cta": {
+        "text": "Open Bolt's pricing page",
+        "url": "https://bolt.new/pricing"
+      }
+    },
+    {
+      "id": "maya-bolt-11",
+      "source_ids": [
+        "pr-112904"
+      ],
+      "confidence": 0.9,
+      "action": "Update the Bolt pricing slide: Pro: \"10M tokens/month with rollover\" → \"Start at 10M tokens per month\".",
+      "why": "Stated on Bolt's own pricing page (https://bolt.new/pricing) on Nov 29, 2026.",
+      "competitor": "Bolt",
+      "page": "pricing",
+      "change": [
+        "Pro: \"10M tokens/month with rollover\" → \"Start at 10M tokens per month\""
+      ],
+      "change_detail": [
+        {
+          "kind": "line_changed",
+          "plan": "Pro",
+          "old": "10M tokens/month with rollover",
+          "new": "Start at 10M tokens per month"
+        }
+      ],
+      "links": [
+        "https://bolt.new/pricing"
+      ],
+      "sources": [
+        {
+          "id": "pr-112904",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        }
+      ],
+      "cta": {
+        "text": "Open Bolt's pricing page",
+        "url": "https://bolt.new/pricing"
+      }
+    },
+    {
+      "id": "maya-bolt-12",
+      "source_ids": [
+        "pr-112905"
+      ],
+      "confidence": 0.9,
+      "action": "Update the Bolt pricing slide: Free: new on the page: \"300K tokens daily limit\".",
+      "why": "Stated on Bolt's own pricing page (https://bolt.new/pricing) on Nov 29, 2026.",
+      "competitor": "Bolt",
+      "page": "pricing",
+      "change": [
+        "Free: new on the page: \"300K tokens daily limit\""
+      ],
+      "change_detail": [
+        {
+          "kind": "line_added",
+          "plan": "Free",
+          "old": null,
+          "new": "300K tokens daily limit"
+        }
+      ],
+      "links": [
+        "https://bolt.new/pricing"
+      ],
+      "sources": [
+        {
+          "id": "pr-112905",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        }
+      ],
+      "cta": {
+        "text": "Open Bolt's pricing page",
+        "url": "https://bolt.new/pricing"
+      }
+    },
+    {
+      "id": "maya-bolt-13",
+      "source_ids": [
+        "pr-112906"
+      ],
+      "confidence": 0.9,
+      "action": "Update the Bolt pricing slide: Free: new on the page: \"1M tokens per month\".",
+      "why": "Stated on Bolt's own pricing page (https://bolt.new/pricing) on Nov 29, 2026.",
+      "competitor": "Bolt",
+      "page": "pricing",
+      "change": [
+        "Free: new on the page: \"1M tokens per month\""
+      ],
+      "change_detail": [
+        {
+          "kind": "line_added",
+          "plan": "Free",
+          "old": null,
+          "new": "1M tokens per month"
+        }
+      ],
+      "links": [
+        "https://bolt.new/pricing"
+      ],
+      "sources": [
+        {
+          "id": "pr-112906",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        }
+      ],
+      "cta": {
+        "text": "Open Bolt's pricing page",
+        "url": "https://bolt.new/pricing"
+      }
+    },
+    {
+      "id": "maya-bolt-14",
+      "source_ids": [
+        "pr-112907"
+      ],
+      "confidence": 0.9,
+      "action": "Update the Bolt pricing slide: no longer on the page: \"Save up to 28%\".",
+      "why": "Stated on Bolt's own pricing page (https://bolt.new/pricing) on Nov 29, 2026.",
+      "competitor": "Bolt",
+      "page": "pricing",
+      "change": [
+        "no longer on the page: \"Save up to 28%\""
+      ],
+      "change_detail": [
+        {
+          "kind": "line_removed",
+          "plan": null,
+          "old": "Save up to 28%",
+          "new": null
+        }
+      ],
+      "links": [
+        "https://bolt.new/pricing"
+      ],
+      "sources": [
+        {
+          "id": "pr-112907",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        }
+      ],
+      "cta": {
+        "text": "Open Bolt's pricing page",
+        "url": "https://bolt.new/pricing"
+      }
     }
   ],
   "skipped": [],
   "run": {
-    "started_at": "2026-11-28T03:57:16+00:00",
+    "started_at": "2026-11-29T03:04:46+00:00",
     "cost_usd": 0.0,
     "errors": []
   }
