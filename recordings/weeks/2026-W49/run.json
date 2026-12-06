@@ -1,7 +1,7 @@
 {
   "week": "2026-W49",
-  "started_at": "2026-12-05T03:40:30+00:00",
-  "finished_at": "2026-12-05T03:40:31+00:00",
+  "started_at": "2026-12-06T03:17:27+00:00",
+  "finished_at": "2026-12-06T03:17:28+00:00",
   "pages": [
     {
       "competitor": "Lovable",
@@ -10,10 +10,10 @@
       "status": "unchanged",
       "signal_ids": [],
       "current": {
-        "captured_at": "2026-12-05T03:39:24+00:00",
+        "captured_at": "2026-12-06T03:15:48+00:00",
         "method": "live",
-        "snapshot": "days/2026-12-05/lovable-pricing.json",
-        "screenshot": "days/2026-12-05/lovable-pricing.jpg",
+        "snapshot": "days/2026-12-06/lovable-pricing.json",
+        "screenshot": "days/2026-12-06/lovable-pricing.jpg",
         "archive_url": null,
         "billing": null
       },
@@ -25,7 +25,7 @@
         "archive_url": null,
         "billing": null
       },
-      "days_captured": 6
+      "days_captured": 7
     },
     {
       "competitor": "Lovable",
@@ -34,10 +34,10 @@
       "status": "unchanged",
       "signal_ids": [],
       "current": {
-        "captured_at": "2026-12-05T03:39:36+00:00",
+        "captured_at": "2026-12-06T03:16:31+00:00",
         "method": "live",
-        "snapshot": "days/2026-12-05/lovable-home.json",
-        "screenshot": "days/2026-12-05/lovable-home.jpg",
+        "snapshot": "days/2026-12-06/lovable-home.json",
+        "screenshot": "days/2026-12-06/lovable-home.jpg",
         "archive_url": null,
         "billing": null
       },
@@ -49,7 +49,7 @@
         "archive_url": null,
         "billing": null
       },
-      "days_captured": 6
+      "days_captured": 7
     },
     {
       "competitor": "Replit",
@@ -58,10 +58,10 @@
       "status": "unchanged",
       "signal_ids": [],
       "current": {
-        "captured_at": "2026-12-05T03:39:50+00:00",
+        "captured_at": "2026-12-06T03:16:46+00:00",
         "method": "live",
-        "snapshot": "days/2026-12-05/replit-pricing.json",
-        "screenshot": "days/2026-12-05/replit-pricing.jpg",
+        "snapshot": "days/2026-12-06/replit-pricing.json",
+        "screenshot": "days/2026-12-06/replit-pricing.jpg",
         "archive_url": null,
         "billing": null
       },
@@ -73,7 +73,7 @@
         "archive_url": null,
         "billing": null
       },
-      "days_captured": 6
+      "days_captured": 7
     },
     {
       "competitor": "Replit",
@@ -82,10 +82,10 @@
       "status": "unchanged",
       "signal_ids": [],
       "current": {
-        "captured_at": "2026-12-05T03:40:03+00:00",
+        "captured_at": "2026-12-06T03:17:00+00:00",
         "method": "live",
-        "snapshot": "days/2026-12-05/replit-home.json",
-        "screenshot": "days/2026-12-05/replit-home.jpg",
+        "snapshot": "days/2026-12-06/replit-home.json",
+        "screenshot": "days/2026-12-06/replit-home.jpg",
         "archive_url": null,
         "billing": null
       },
@@ -97,7 +97,7 @@
         "archive_url": null,
         "billing": null
       },
-      "days_captured": 6
+      "days_captured": 7
     },
     {
       "competitor": "Bolt",
@@ -121,10 +121,10 @@
         "pr-120507"
       ],
       "current": {
-        "captured_at": "2026-12-05T03:40:18+00:00",
+        "captured_at": "2026-12-06T03:17:14+00:00",
         "method": "live",
-        "snapshot": "days/2026-12-05/bolt-pricing.json",
-        "screenshot": "days/2026-12-05/bolt-pricing.jpg",
+        "snapshot": "days/2026-12-06/bolt-pricing.json",
+        "screenshot": "days/2026-12-06/bolt-pricing.jpg",
         "archive_url": null,
         "billing": "monthly"
       },
@@ -136,7 +136,7 @@
         "archive_url": null,
         "billing": "monthly"
       },
-      "days_captured": 6
+      "days_captured": 7
     },
     {
       "competitor": "Bolt",
@@ -145,10 +145,10 @@
       "status": "unchanged",
       "signal_ids": [],
       "current": {
-        "captured_at": "2026-12-05T03:40:30+00:00",
+        "captured_at": "2026-12-06T03:17:27+00:00",
         "method": "live",
-        "snapshot": "days/2026-12-05/bolt-home.json",
-        "screenshot": "days/2026-12-05/bolt-home.jpg",
+        "snapshot": "days/2026-12-06/bolt-home.json",
+        "screenshot": "days/2026-12-06/bolt-home.jpg",
         "archive_url": null,
         "billing": null
       },
@@ -160,7 +160,7 @@
         "archive_url": null,
         "billing": null
       },
-      "days_captured": 6
+      "days_captured": 7
     }
   ]
 }
