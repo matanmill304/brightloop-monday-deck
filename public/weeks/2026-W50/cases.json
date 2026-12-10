@@ -72,6 +72,62 @@
       "source": "bolt.new/pricing",
       "ts": "2026-12-08T07:44:31Z",
       "text": "No longer on the pricing page (Free plan): \"1M tokens per month\""
+    },
+    {
+      "id": "pr-121001",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-10T10:26:09Z",
+      "text": "Headline changed from \"Explore plans\" to \"Pricing\"."
+    },
+    {
+      "id": "pr-121002",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-10T10:26:09Z",
+      "text": "Subheadline changed from \"Start for free. Upgrade as you grow.\" to \"Start for free. Upgrade as you go.\"."
+    },
+    {
+      "id": "pr-121003",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-10T10:26:09Z",
+      "text": "Top-of-page buttons changed: now \"Monthly\"; now \"Yearly\"; now \"Start free\"; now \"Get Pro\"; now \"Start a team\"; no longer \"YEARLY SAVE UP TO 28%\"; no longer \"MONTHLY\"."
+    },
+    {
+      "id": "pr-121004",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-10T10:26:09Z",
+      "text": "Changed on the pricing page (Pro plan): \"10M tokens/month with rollover\" → \"Start at 10M tokens per month\""
+    },
+    {
+      "id": "pr-121005",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-10T10:26:09Z",
+      "text": "New on the pricing page (Free plan): \"300K tokens daily limit\""
+    },
+    {
+      "id": "pr-121006",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-10T10:26:09Z",
+      "text": "New on the pricing page (Free plan): \"1M tokens per month\""
+    },
+    {
+      "id": "pr-121007",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-10T10:26:09Z",
+      "text": "No longer on the pricing page: \"Save up to 28%\""
     }
   ]
 }
