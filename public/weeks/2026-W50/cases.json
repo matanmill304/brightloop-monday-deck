@@ -128,6 +128,62 @@
       "source": "bolt.new/pricing",
       "ts": "2026-12-10T10:26:09Z",
       "text": "No longer on the pricing page: \"Save up to 28%\""
+    },
+    {
+      "id": "pr-121101",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-11T11:36:08Z",
+      "text": "Headline changed from \"Pricing\" to \"Explore plans\"."
+    },
+    {
+      "id": "pr-121102",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-11T11:36:08Z",
+      "text": "Subheadline changed from \"Start for free. Upgrade as you go.\" to \"Start for free. Upgrade as you grow.\"."
+    },
+    {
+      "id": "pr-121103",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-11T11:36:08Z",
+      "text": "Top-of-page buttons changed: now \"YEARLY SAVE UP TO 28%\"; now \"MONTHLY\"; no longer \"Monthly\"; no longer \"Yearly\"; no longer \"Start free\"; no longer \"Get Pro\"; no longer \"Start a team\"."
+    },
+    {
+      "id": "pr-121104",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-11T11:36:08Z",
+      "text": "Changed on the pricing page (Pro plan): \"Start at 10M tokens per month\" → \"10M tokens/month with rollover\""
+    },
+    {
+      "id": "pr-121105",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-11T11:36:08Z",
+      "text": "New on the pricing page: \"Save up to 28%\""
+    },
+    {
+      "id": "pr-121106",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-11T11:36:08Z",
+      "text": "No longer on the pricing page (Free plan): \"300K tokens daily limit\""
+    },
+    {
+      "id": "pr-121107",
+      "type": "pricing",
+      "competitor": "Bolt",
+      "source": "bolt.new/pricing",
+      "ts": "2026-12-11T11:36:08Z",
+      "text": "No longer on the pricing page (Free plan): \"1M tokens per month\""
     }
   ]
 }
