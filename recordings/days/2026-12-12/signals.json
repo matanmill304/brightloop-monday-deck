@@ -1,0 +1,58 @@
+[
+  {
+    "id": "pr-121201",
+    "type": "pricing",
+    "competitor": "Bolt",
+    "source": "bolt.new/pricing",
+    "ts": "2026-12-12T11:53:28Z",
+    "text": "Headline changed from \"Explore plans\" to \"Pricing\"."
+  },
+  {
+    "id": "pr-121202",
+    "type": "pricing",
+    "competitor": "Bolt",
+    "source": "bolt.new/pricing",
+    "ts": "2026-12-12T11:53:28Z",
+    "text": "Subheadline changed from \"Start for free. Upgrade as you grow.\" to \"Start for free. Upgrade as you go.\"."
+  },
+  {
+    "id": "pr-121203",
+    "type": "pricing",
+    "competitor": "Bolt",
+    "source": "bolt.new/pricing",
+    "ts": "2026-12-12T11:53:28Z",
+    "text": "Top-of-page buttons changed: now \"Monthly\"; now \"Yearly\"; now \"Start free\"; now \"Get Pro\"; now \"Start a team\"; no longer \"YEARLY SAVE UP TO 28%\"; no longer \"MONTHLY\"."
+  },
+  {
+    "id": "pr-121204",
+    "type": "pricing",
+    "competitor": "Bolt",
+    "source": "bolt.new/pricing",
+    "ts": "2026-12-12T11:53:28Z",
+    "text": "Changed on the pricing page (Pro plan): \"10M tokens/month with rollover\" → \"Start at 10M tokens per month\""
+  },
+  {
+    "id": "pr-121205",
+    "type": "pricing",
+    "competitor": "Bolt",
+    "source": "bolt.new/pricing",
+    "ts": "2026-12-12T11:53:28Z",
+    "text": "New on the pricing page (Free plan): \"300K tokens daily limit\""
+  },
+  {
+    "id": "pr-121206",
+    "type": "pricing",
+    "competitor": "Bolt",
+    "source": "bolt.new/pricing",
+    "ts": "2026-12-12T11:53:28Z",
+    "text": "New on the pricing page (Free plan): \"1M tokens per month\""
+  },
+  {
+    "id": "pr-121207",
+    "type": "pricing",
+    "competitor": "Bolt",
+    "source": "bolt.new/pricing",
+    "ts": "2026-12-12T11:53:28Z",
+    "text": "No longer on the pricing page: \"Save up to 28%\""
+  }
+]
