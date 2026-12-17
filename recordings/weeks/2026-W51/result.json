@@ -504,11 +504,47 @@
         "text": "Open Bolt's pricing page",
         "url": "https://bolt.new/pricing"
       }
+    },
+    {
+      "id": "maya-lovable-1",
+      "source_ids": [
+        "sg-121701"
+      ],
+      "confidence": 0.9,
+      "action": "Update the Lovable homepage slide: new on the page: \"Up to 20%\".",
+      "why": "Stated on Lovable's own homepage page (https://lovable.dev) on Dec 17, 2026.",
+      "competitor": "Lovable",
+      "page": "home",
+      "change": [
+        "new on the page: \"Up to 20%\""
+      ],
+      "change_detail": [
+        {
+          "kind": "line_added",
+          "plan": null,
+          "old": null,
+          "new": "Up to 20%"
+        }
+      ],
+      "links": [
+        "https://lovable.dev"
+      ],
+      "sources": [
+        {
+          "id": "sg-121701",
+          "source": "lovable.dev",
+          "class": "official"
+        }
+      ],
+      "cta": {
+        "text": "Open Lovable's homepage page",
+        "url": "https://lovable.dev"
+      }
     }
   ],
   "skipped": [],
   "run": {
-    "started_at": "2026-12-16T00:40:42+00:00",
+    "started_at": "2026-12-17T02:28:11+00:00",
     "cost_usd": 0.0,
     "errors": []
   }
