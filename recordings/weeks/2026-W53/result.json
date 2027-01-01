@@ -4,6 +4,7 @@
     {
       "id": "maya-bolt-1",
       "source_ids": [
+        "pr-010101",
         "pr-122901"
       ],
       "confidence": 0.9,
@@ -27,6 +28,11 @@
       ],
       "sources": [
         {
+          "id": "pr-010101",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        },
+        {
           "id": "pr-122901",
           "source": "bolt.new/pricing",
           "class": "official"
@@ -40,6 +46,7 @@
     {
       "id": "maya-bolt-2",
       "source_ids": [
+        "pr-010102",
         "pr-122902"
       ],
       "confidence": 0.9,
@@ -63,6 +70,11 @@
       ],
       "sources": [
         {
+          "id": "pr-010102",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        },
+        {
           "id": "pr-122902",
           "source": "bolt.new/pricing",
           "class": "official"
@@ -76,6 +88,7 @@
     {
       "id": "maya-bolt-3",
       "source_ids": [
+        "pr-010103",
         "pr-122903"
       ],
       "confidence": 0.9,
@@ -99,6 +112,11 @@
       ],
       "sources": [
         {
+          "id": "pr-010103",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        },
+        {
           "id": "pr-122903",
           "source": "bolt.new/pricing",
           "class": "official"
@@ -112,6 +130,7 @@
     {
       "id": "maya-bolt-4",
       "source_ids": [
+        "pr-010104",
         "pr-122904"
       ],
       "confidence": 0.9,
@@ -135,6 +154,11 @@
       ],
       "sources": [
         {
+          "id": "pr-010104",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        },
+        {
           "id": "pr-122904",
           "source": "bolt.new/pricing",
           "class": "official"
@@ -148,6 +172,7 @@
     {
       "id": "maya-bolt-5",
       "source_ids": [
+        "pr-010105",
         "pr-122905"
       ],
       "confidence": 0.9,
@@ -171,6 +196,11 @@
       ],
       "sources": [
         {
+          "id": "pr-010105",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        },
+        {
           "id": "pr-122905",
           "source": "bolt.new/pricing",
           "class": "official"
@@ -184,6 +214,7 @@
     {
       "id": "maya-bolt-6",
       "source_ids": [
+        "pr-010106",
         "pr-122906"
       ],
       "confidence": 0.9,
@@ -207,6 +238,11 @@
       ],
       "sources": [
         {
+          "id": "pr-010106",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        },
+        {
           "id": "pr-122906",
           "source": "bolt.new/pricing",
           "class": "official"
@@ -220,6 +256,7 @@
     {
       "id": "maya-bolt-7",
       "source_ids": [
+        "pr-010107",
         "pr-122907"
       ],
       "confidence": 0.9,
@@ -242,6 +279,11 @@
         "https://bolt.new/pricing"
       ],
       "sources": [
+        {
+          "id": "pr-010107",
+          "source": "bolt.new/pricing",
+          "class": "official"
+        },
         {
           "id": "pr-122907",
           "source": "bolt.new/pricing",
@@ -508,7 +550,7 @@
   ],
   "skipped": [],
   "run": {
-    "started_at": "2026-12-31T02:44:05+00:00",
+    "started_at": "2027-01-01T02:45:44+00:00",
     "cost_usd": 0.0,
     "errors": []
   }
